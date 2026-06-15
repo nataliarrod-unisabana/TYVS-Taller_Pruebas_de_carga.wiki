@@ -39,9 +39,9 @@ El modo de fallo es **agotamiento de conexiones**, evidenciado por los tiempos e
 ## Reportes HTML
 
 Los reportes HTML interactivos de cada escenario están disponibles en `perf/results/`:
-- `baseline-report.html`
-- `load-report.html`
-- `stress-report.html`
+- [baseline-report.html](https://github.com/nataliarrod-unisabana/TYVS-Taller_Pruebas_de_carga/blob/main/perf/results/baseline-report.html)
+- [load-report.html](https://github.com/nataliarrod-unisabana/TYVS-Taller_Pruebas_de_carga/blob/main/perf/results/load-report.html)
+- [stress-report.html](https://github.com/nataliarrod-unisabana/TYVS-Taller_Pruebas_de_carga/blob/main/perf/results/stress-report.html)
 
 ---
 
