@@ -24,6 +24,9 @@ El pipeline ejecuta el escenario **baseline** como gate de integración. Los esc
 
 Esta separación sigue la práctica estándar de la industria: validaciones rápidas en el gate de PR, y pruebas de carga intensivas ejecutadas bajo demanda en entornos controlados.
 
+<img width="1877" height="862" alt="image" src="https://github.com/user-attachments/assets/2f569ad2-9b03-4f06-9f81-7670fa341da3" />
+*Pipeline `github-actions.yml` ejecutado correctamente: estado Success, escenario baseline aprobado y artefactos publicados.*
+
 ---
 
 Anterior: [[Gestión de defectos|08-Gestion-de-defectos]] · Siguiente: [[Conclusiones y reflexión técnica|10-Conclusiones-y-reflexion]]
